@@ -1,0 +1,27 @@
+'''Wikibot Terminal Tool''' is a terminal utility that allows you to maintain your wikibot cron and function scripts maintainance, such as automatic schedules settings, manual bot command entry for semi-automatic work, kill an automatic process, etc. Program logs all events into two log files: `run.log` and `error.log`. Continue reading for further details
+
+== First Configuration ==
+After you download the program (shipped as a ZIP file with executable binary and licence and readme text files), it will first ask you to install configuration of your wikibot:
+* Wiki domain the wikibot operates on
+* Wikibot main configuration script (has to be part of wikibot's userspace on said Wiki)
+* Wikibot functions definition script (has to pe part of wikibot's userspace, too)
+It will run configuration in case that something is missing from the configuration file (ignores invalid entries, though) or the configuration file seems to be missing or unreadable. Configuration file is always missing before first run, so you get the point. It will ask only for certain configuration entries that are missing, so if your configuration file changed and an entry disappeared (or was rendered invalid), it will ask for new configuration of that entry. After you configure all required entries, it will proceed to try out the connection. If no connection can be established (eighter wiki server is down, accessed configuration entries are missing or internet connection is unavailable), it will end the program.
+
+If you happen to misconfigured something, you can always manually change configuration file found in program root directory as <code>config.cfg</code> file. To change configuration, simply open the file in your plain text editor (e.g. ''Notepad'' on Windows or ''Gedit'' on Linux). Change only entries after the <code>=</code> character! Do not change entries before that one! These act as keywords for configuration. Program will read out the configuration file to gather required informations for successful connection. Configuration entries order doesn't matter. But white characters do matter. Keywords must NOT contain any in order to get it working properly.
+
+No white characters are allowed around the <code>=</code> character. Entry points should not contain white characters at the beginning, however can further. Domain should not contain any white characters. Wikibot configuration filenames (main and functions scripts) can, specific characters are further converted to proper Wiki characters.
+
+== Help Topics ==
+By typing <code>help</code> command, program will list you number of topics in which you can search for further help. For listing a specific topic or command help, type <code>help <topic></code> or <code>help <command></code>.
+* Topics list is as follows:
+** <code>maintainance</code> - List all commands used for wikibot maintainance.
+** <code>manual-entry</code> - List all commands used for manual wikibot command entry.
+** <code>emergency</code> - List all commands used in emergency situations (wikibot caused a damage and needs to be restricted).
+** <code>settings</code> - List all settings commands used for configuration settings change (will write changes immediately).
+** <code>authentication</code> - List all commands used for wikibot authentication (wikibot account maintainance: mainly login and logout)
+
+=== Maintainance ===
+''TBD - write next topics and commands for next details
+
+== Commands List ==
+All commands list are available under Wiki page [[Help Topic Commands]].
