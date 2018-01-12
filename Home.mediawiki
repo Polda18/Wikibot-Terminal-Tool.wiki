@@ -4,6 +4,7 @@ This listing contains everything you need to know about the command line termina
 
 == Wiki pages ==
 This page contains links to all important pages listed in this Wiki:
+* [[Terminal Tool Help]]
 * ''To Be Done''
 <!-- MODIFY WHEN CREATING NEW PAGES CONTAINING IMPORTANT INFORMATIONS -->
 
