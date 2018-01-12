@@ -24,4 +24,4 @@ By typing <code>help</code> command, program will list you number of topics in w
 ''TBD - write next topics and commands for next details
 
 == Commands List ==
-All commands list are available under Wiki page [[Help Topic Commands]].
+All commands help is available under Wiki page [[Help Topic Commands]].
