@@ -20,8 +20,5 @@ By typing <code>help</code> command, program will list you number of topics in w
 ** <code>settings</code> - List all settings commands used for configuration settings change (will write changes immediately).
 ** <code>authentication</code> - List all commands used for wikibot authentication (wikibot account maintainance: mainly login and logout)
 
-=== Maintainance ===
-''TBD - write next topics and commands for next details
-
 == Commands List ==
 All commands help is available under Wiki page [[Help Topic Commands]].
