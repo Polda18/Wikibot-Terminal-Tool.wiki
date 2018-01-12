@@ -1,0 +1,11 @@
+'''Welcome to the Wikibot-Terminal-Tool specifications listing!'''
+
+This listing contains everything you need to know about the command line terminal tool, including development details for those who want to contribute. Make sure to read out all specifications listed on this Wiki.
+
+== Wiki pages ==
+This page contains links to all important pages listed in this Wiki:
+* ''To Be Done''
+<!-- MODIFY WHEN CREATING NEW PAGES CONTAINING IMPORTANT INFORMATIONS -->
+
+== Release ==
+When the initial development is done, compiled binaries for Windows, Mac and Linux will be released. This first release comes in its own ZIP file for each platform, containing an executable, licence information and readme file with instructions about installation. These instructions can be read on this Wiki, too.
