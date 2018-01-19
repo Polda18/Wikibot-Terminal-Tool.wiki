@@ -9,8 +9,8 @@ authentication - List all commands used for wikibot authentication (wikibot acco
 == Maintainance ==
 This topic contains <code>maintanance</code> related commands:
 * <code>list <def></code> - List bot specific entity defined by command parameter
-** <code>list functions</code> - List bot functions. This is the functions definition list terminal takes from configuration.
-** <code>list commands</code> - List bot commands. These commands are used for configuring the bot itself. Usable for quick review of bot configuration commands including its parameters. This is the commands definition list terminal takes from configuration.
+** <code>list functions</code> - List bot functions. This is the functions definition list terminal takes from JSON definition file specified in configuration.
+** <code>list commands</code> - List bot commands. These commands are used for configuring the bot itself. Usable for quick review of bot configuration commands including its parameters. This is the commands definition list terminal takes from JSON definition file specified in configuration.
 * <code>do <command line></code> - Do bot command (with parameters) for the bot configuration. Commands from <code>list commands</code> take place here.
 * <code>config [parm]</code> - Edit configuration.
 ** <code>config wiki</code> - Edit wiki server host name
