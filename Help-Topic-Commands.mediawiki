@@ -1,8 +1,23 @@
 All help commands are listed under their appropriate topics.
-
+<!--
+maintainance - List all commands used for wikibot maintainance.
+manual-entry - List all commands used for manual wikibot command entry.
+emergency - List all commands used in emergency situations (wikibot caused a damage and needs to be restricted).
+settings - List all settings commands used for configuration settings change (will write changes immediately).
+authentication - List all commands used for wikibot authentication (wikibot account maintainance: mainly login and logout)
+-->
 == Maintainance ==
-This topic contains maintanance related commands:
-* ''TBD''
+This topic contains <code>maintanance</code> related commands:
+* <code>list <def></code> - List bot specific entity defined by command parameter
+** <code>list functions</code> - List bot functions. This is the functions definition list terminal takes from configuration.
+** <code>list commands</code> - List bot commands. These commands are used for configuring the bot itself. Usable for quick review of bot configuration commands including its parameters. This is the commands definition list terminal takes from configuration.
+* <code>do <command line></code> - Do bot command (with parameters) for the bot configuration. Commands from <code>list commands</code> take place here.
+* <code>config [parm]</code> - Edit configuration.
+** <code>config wiki</code> - Edit wiki server host name
+** <code>config script</code> - Edit bot main script URL
+** <code>config functions</code> - Edit bot functions definition URL
+** <code>config commands</code> - Edit bot commands definition URL
+** <code>config all</code> - Edit all configuration points (default)
 
 == ''Next'' ==
 ''TBD''
